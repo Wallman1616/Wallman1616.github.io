@@ -5,7 +5,7 @@
 
 /* 2. Your palette: replace these with your Adobe Color hex codes. */
 :root {
-    --background: #3293DB;   /* the page */
+    --background: #3293DB;   /* the whole page */
     --text:       #57401D;   /* writing */
     --accent:     #CFC142;   /* headings, links, etc. */
 
